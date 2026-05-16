@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notion — AI Strategic Plan 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #f8f6f1;
+  --surface:   #ffffff;
+  --surface2:  #f2f0eb;
+  --border:    #e2ddd6;
+  --border-dk: #ccc8c0;
+  --text:      #1c1a17;
+  --text-mid:  #6b6760;
+  --text-dim:  #a39f99;
+  --accent:    #2d6a4f;
+  --accent-lt: #e8f3ee;
+  --amber:     #b85c00;
+  --serif:     'Lora', Georgia, serif;
+  --sans:      'DM Sans', sans-serif;
+  --mono:      'DM Mono', monospace;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(248,246,241,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.brand-name {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.brand-doc {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  color: var(--text-dim);
+  letter-spacing: 0.06em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.25rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 0.82rem;
+  color: var(--text-mid);
+  text-decoration: none;
+  transition: color 0.18s;
+  font-weight: 400;
+}
+
+.nav-links a:hover { color: var(--text); }
+
+.nav-tag {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  color: var(--text-dim);
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--border-dk);
+  border-radius: 2px;
+}
+
+/* ── HERO ── */
+.hero {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 5rem 2rem 4rem;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 5rem;
+  align-items: start;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-eyebrow {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 1.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.hero-eyebrow::before {
+  content: '';
+  width: 20px; height: 1.5px;
+  background: var(--accent);
+  display: block;
+  flex-shrink: 0;
+}
+
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 4.5vw, 4.2rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 2rem;
+}
+
+h1 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.hero-lead {
+  font-size: 1.05rem;
+  line-height: 1.72;
+  color: var(--text-mid);
+  max-width: 540px;
+}
+
+.hero-lead strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.stats-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-top: 0.5rem;
+}
+
+.stat {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.stat:first-child { border-top: 1px solid var(--border); }
+
+.stat-num {
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--text);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 0.35rem;
+}
+
+.stat-label {
+  font-size: 0.82rem;
+  color: var(--text-mid);
+  line-height: 1.4;
+}
+
+.stat-sub {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+  margin-top: 0.3rem;
+}
+
+/* ── SECTIONS ── */
+section {
+  border-bottom: 1px solid var(--border);
+}
+
+.section-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 4.5rem 2rem;
+}
+
+.section-header {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+  align-items: baseline;
+}
+
+.s-num {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  color: var(--text-dim);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding-top: 0.45rem;
+}
+
+h2 {
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 3rem;
+}
+
+.prose p {
+  font-size: 0.95rem;
+  line-height: 1.78;
+  color: var(--text-mid);
+  margin-bottom: 1rem;
+  max-width: 640px;
+}
+.prose p:last-child { margin-bottom: 0; }
+
+/* ── TILES ── */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.tile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+}
+.tile:hover { border-color: var(--border-dk); }
+
+.tile-tag {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+  display: block;
+}
+
+.tile h4 {
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+
+.tile p {
+  font-size: 0.83rem;
+  line-height: 1.6;
+  color: var(--text-mid);
+}
+
+/* ── TABLE ── */
+.table-wrap { display: grid; grid-template-columns: 160px 1fr; gap: 3rem; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+thead th {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  text-align: left;
+  padding: 0 1.5rem 0.75rem 0;
+  border-bottom: 1px solid var(--border-dk);
+  font-weight: 400;
+}
+thead th:last-child { padding-right: 0; }
+
+tbody td {
+  padding: 0.9rem 1.5rem 0.9rem 0;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  color: var(--text-mid);
+  line-height: 1.5;
+}
+tbody td:last-child { padding-right: 0; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover td { color: var(--text); }
+
+.comp-name {
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  font-size: 0.88rem;
+}
+
+.wedge { color: var(--accent); font-style: italic; }
+
+.note-box {
+  margin-top: 1.75rem;
+  background: #fdf8f4;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--amber);
+  border-radius: 4px;
+  padding: 1.25rem 1.5rem;
+  max-width: 680px;
+}
+
+.note-box .note-label {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 0.6rem;
+  display: block;
+}
+
+.note-box p {
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: var(--text-mid);
+}
+
+/* ── PILLARS ── */
+.pillar {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 3rem;
+  padding: 2.75rem 0;
+  border-top: 1px solid var(--border);
+}
+.pillar:last-child { border-bottom: 1px solid var(--border); }
+
+.p-meta { }
+
+.p-index {
+  font-family: var(--serif);
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--border-dk);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+  font-style: italic;
+}
+
+.p-tag {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.p-body {}
+
+.p-category {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.p-body h3 {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+  line-height: 1.25;
+}
+
+.p-body > p {
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: var(--text-mid);
+  margin-bottom: 1.25rem;
+  max-width: 620px;
+}
+
+.action-list {
+  list-style: none;
+  max-width: 620px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.action-list li {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-mid);
+  padding: 0.7rem 1rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+}
+.action-list li:last-child { border-bottom: none; }
+.action-list li::before {
+  content: '→';
+  color: var(--accent);
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.kpi {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 0.35rem 0.7rem;
+}
+.kpi::before { content: '◎'; color: var(--accent); font-size: 0.5rem; }
+
+/* ── AVOID ── */
+.avoid-cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1.25rem;
+  max-width: 720px;
+}
+
+.avoid-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.25rem;
+}
+
+.avoid-card h4 {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-dim);
+  text-decoration: line-through;
+  text-decoration-color: var(--border-dk);
+  margin-bottom: 0.5rem;
+}
+
+.avoid-card p {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+}
+
+/* ── ROADMAP ── */
+.phases {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1.25rem;
+  max-width: 720px;
+}
+
+.phase {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+
+.phase-period {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.phase h4 {
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.phase ul { list-style: none; }
+
+.phase ul li {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--text-mid);
+  padding: 0.3rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.phase ul li:first-child { border-top: none; }
+
+/* ── CLOSE ── */
+.close-section {
+  background: var(--surface);
+  border-bottom: none;
+}
+
+.close-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 3rem;
+}
+
+.close-label {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  padding-top: 0.4rem;
+}
+
+.close-body {}
+
+blockquote {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.8vw, 2.4rem);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 2rem;
+  max-width: 680px;
+}
+
+blockquote em { color: var(--accent); font-style: normal; }
+
+.close-body p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text-mid);
+  max-width: 600px;
+  margin-bottom: 1rem;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}
+
+.footer-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 1.25rem 2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer p {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+}
+
+/* ── REVEAL ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.reveal.visible { opacity: 1; transform: none; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; gap: 2.5rem; }
+  .section-header, .two-col, .table-wrap,
+  .pillar, .close-inner { grid-template-columns: 1fr; gap: 1.5rem; }
+  .tiles, .phases, .avoid-cards { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="brand">
+      <span class="brand-name">Notion</span>
+      <span class="brand-doc">AI Strategy · 2026</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#market">Market</a></li>
+      <li><a href="#competition">Competition</a></li>
+      <li><a href="#strategy">Pillars</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#metrics">Metrics</a></li>
+    </ul>
+    <span class="nav-tag">Internal · May 2026</span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">Strategic Plan · May 2026</p>
+    <h1>How Notion wins the<br><em>intelligent</em> work OS</h1>
+    <p class="hero-lead">
+      Notion should stop competing on features and start competing on <strong>context</strong>.
+      No other tool combines structured databases, unstructured knowledge, and programmable AI.
+      The strategy is to make Notion the layer where context lives — and to build agents that act on it in ways no competitor can replicate quickly.
+    </p>
+  </div>
+  <div class="stats-col">
+    <div class="stat reveal">
+      <div class="stat-num">$147B</div>
+      <div class="stat-label">Productivity software market by 2030</div>
+      <div class="stat-sub">~14% CAGR — Research &amp; Markets</div>
+    </div>
+    <div class="stat reveal">
+      <div class="stat-num">40%</div>
+      <div class="stat-label">Enterprise apps with AI agents by end of 2026</div>
+      <div class="stat-sub">Up from &lt;5% in 2025 — Gartner</div>
+    </div>
+    <div class="stat reveal">
+      <div class="stat-num">1M+</div>
+      <div class="stat-label">Custom Agents created in 2 months</div>
+      <div class="stat-sub">Demand signal is proven</div>
+    </div>
+    <div class="stat reveal">
+      <div class="stat-num">70%</div>
+      <div class="stat-label">Faster AI autofill since Jan 2026</div>
+      <div class="stat-sub">Sub-3 second response times</div>
+    </div>
+  </div>
+</div>
+
+<!-- MARKET -->
+<section id="market">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="s-num">01 — Market</span>
+      <h2>Context is the new competitive advantage</h2>
+    </div>
+    <div class="two-col reveal">
+      <div></div>
+      <div class="prose">
+        <p>The productivity market stood at roughly $110B in 2026 and is heading for $195B by 2031. Within that, AI productivity tools are growing at 24.7% CAGR. The inflection is real: buyers have moved past "does this tool have AI?" to "does this AI actually know my business?" That is the question Notion must answer more convincingly than Microsoft, Atlassian, or any AI-native challenger.</p>
+        <p>The December 2025 decision to bundle AI into all paid plans — eliminating the $8–10/seat add-on — was the right call. The next phase is not adding more AI features. It's making the AI so embedded in daily work that removing it becomes structurally damaging.</p>
+      </div>
+    </div>
+    <div class="two-col" style="margin-top: 2rem;">
+      <div></div>
+      <div class="tiles reveal">
+        <div class="tile">
+          <span class="tile-tag">Tailwind</span>
+          <h4>AI is table stakes, not a differentiator</h4>
+          <p>Microsoft, Google, and Atlassian all have AI. The winner is the one with the deepest context — not the best model. Notion's data architecture is the structural advantage.</p>
+        </div>
+        <div class="tile">
+          <span class="tile-tag">Tailwind</span>
+          <h4>Bundling creates gravity</h4>
+          <p>Microsoft charges $30/user/month for Copilot. That overhead creates a real wedge in enterprise procurement conversations that Notion should systematically exploit.</p>
+        </div>
+        <div class="tile">
+          <span class="tile-tag">Imperative</span>
+          <h4>Enterprise is where revenue compounds</h4>
+          <p>SMBs adopt fast and churn fast. Mid-market teams (100–5,000 seats) generate high ARPU and expand organically. That is where this strategy must land.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETITION -->
+<section id="competition">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="s-num">02 — Competition</span>
+      <h2>Landscape and honest self-assessment</h2>
+    </div>
+    <div class="table-wrap reveal">
+      <div></div>
+      <div>
+        <table>
+          <thead>
+            <tr>
+              <th>Competitor</th>
+              <th>Their strength</th>
+              <th>Their AI angle</th>
+              <th>Notion's wedge</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="comp-name">Microsoft 365 + Loop</span></td>
+              <td>Ubiquity, enterprise trust</td>
+              <td>Copilot at +$30/seat across Office</td>
+              <td class="wedge">Expensive; Loop has shallow database support</td>
+            </tr>
+            <tr>
+              <td><span class="comp-name">Confluence + Rovo</span></td>
+              <td>Engineering teams, Jira lock-in</td>
+              <td>Rovo AI on Premium tier</td>
+              <td class="wedge">Rigid, doc-centric; weak outside engineering</td>
+            </tr>
+            <tr>
+              <td><span class="comp-name">Coda</span></td>
+              <td>Formula-based doc-DB hybrid</td>
+              <td>Experimental AI blocks</td>
+              <td class="wedge">Smaller ecosystem, weaker agent infrastructure</td>
+            </tr>
+            <tr>
+              <td><span class="comp-name">Airtable</span></td>
+              <td>Database power users</td>
+              <td>AI field autofill</td>
+              <td class="wedge">Pure data — no knowledge or narrative layer</td>
+            </tr>
+            <tr>
+              <td><span class="comp-name">Linear / Asana</span></td>
+              <td>Task and project specialists</td>
+              <td>AI task generation</td>
+              <td class="wedge">Narrow scope; not a knowledge platform</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="note-box">
+          <span class="note-label">Honest self-assessment</span>
+          <p>Performance degrades on large databases. No offline mode blocks regulated industries. Notion AI is a closed system with no cross-application workflows. Enterprise security lags SharePoint on granular permissions. The blank-canvas onboarding problem continues to slow enterprise adoption. These are known and fixable.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGY -->
+<section id="strategy">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="s-num">03 — Strategy</span>
+      <h2>Five pillars to win</h2>
+    </div>
+
+    <div class="pillar reveal">
+      <div class="p-meta">
+        <div class="p-index">01</div>
+        <div class="p-tag">Core Moat</div>
+      </div>
+      <div class="p-body">
+        <span class="p-category">Context as competitive advantage</span>
+        <h3>Make Context the Moat</h3>
+        <p>Notion is the only platform combining structured databases, unstructured knowledge pages, and programmable compute. That intersection creates a context layer no competitor can replicate quickly. The goal: make this advantage deep, legible, and expensive to leave — before Microsoft Loop closes the database feature gap in 12–18 months.</p>
+        <ul class="action-list">
+          <li>Push AI relation traversal beyond one level toward full-graph context, then to predictive surfacing before users ask.</li>
+          <li>Build a visible workspace knowledge graph — pages, databases, agents, workers as navigable, interconnected nodes.</li>
+          <li>Launch domain-tuned agent personas (Engineering, Sales, Research) pre-loaded with relevant context to cut time-to-value for new teams.</li>
+        </ul>
+        <span class="kpi">Urgency: 12–18 month window before Loop closes the database gap</span>
+      </div>
+    </div>
+
+    <div class="pillar reveal">
+      <div class="p-meta">
+        <div class="p-index">02</div>
+        <div class="p-tag">Enterprise Trust</div>
+      </div>
+      <div class="p-body">
+        <span class="p-category">Governance at agent scale</span>
+        <h3>Make Agents Enterprise-Ready</h3>
+        <p>Over a million Custom Agents were created in two months. The adoption signal is proven. The bottleneck now is governance — IT needs control levers, security teams need audit trails, executives need cost visibility. The May 2026 admin controls were the right first move. Double down.</p>
+        <ul class="action-list">
+          <li>Agent Certification Program: lightweight review before workspace-wide deployment, giving IT control without killing velocity.</li>
+          <li>Full audit logs for every agent action with SIEM integrations — table-stakes for any SOC 2 or compliance conversation.</li>
+          <li>Agent Templates Marketplace: curated, IT-approved configurations that capture grassroots creativity and create a community moat.</li>
+          <li>Graduated permissions: agents request elevated access on-demand (read → write → external API) with human approval checkpoints.</li>
+        </ul>
+        <span class="kpi">Target: 3+ admin-approved agents per enterprise workspace within 6 months</span>
+      </div>
+    </div>
+
+    <div class="pillar reveal">
+      <div class="p-meta">
+        <div class="p-index">03</div>
+        <div class="p-tag">Platform Bet</div>
+      </div>
+      <div class="p-body">
+        <span class="p-category">Winning the developer layer</span>
+        <h3>Own the Developer Ecosystem</h3>
+        <p>Workers and the CLI are Notion's most underappreciated strategic investments. Developers who build on Notion become permanent advocates — and the integrations they create become switching costs. This is a platform play: done right, a third-party ecosystem compounds Notion's value without Notion building it.</p>
+        <ul class="action-list">
+          <li>Elevate Workers DX: richer SDK, local dev emulation, proper error tracing. It needs to feel like Cloudflare Workers, not a beta feature.</li>
+          <li>Ship 20+ native Workers connectors for Salesforce, HubSpot, Jira, GitHub, Zendesk, Snowflake, Stripe. One-click deploys that make Notion the integration hub.</li>
+          <li>Position Notion as an MCP server — making Notion data accessible to AI coding tools, browser agents, and desktop agents natively.</li>
+          <li>Generous free tier for builders. Revenue comes from scale, not from taxing experimentation.</li>
+        </ul>
+        <span class="kpi">Target: 50,000 active Workers deployments by end of 2026</span>
+      </div>
+    </div>
+
+    <div class="pillar reveal">
+      <div class="p-meta">
+        <div class="p-index">04</div>
+        <div class="p-tag">Conversion</div>
+      </div>
+      <div class="p-body">
+        <span class="p-category">Fixing enterprise onboarding</span>
+        <h3>Solve the Enterprise Conversion Funnel</h3>
+        <p>Notion is loved by product and design teams but stalls at enterprise procurement because of predictable, fixable gaps: no offline mode, blank-canvas anxiety, and security controls below what IT teams require. Solving these is worth more than shipping another AI capability. The deals are already forming — the friction is known.</p>
+        <ul class="action-list">
+          <li>Notion for IT: admin console with SCIM, data residency controls, DLP configuration, and agent governance in a single pane.</li>
+          <li>Vertical starter packs for five personas: Product & Engineering, Marketing, Sales, HR, Professional Services. Pre-wired databases, agents, automations.</li>
+          <li>Offline mode — finally. Regulated industries can't fully adopt without it. The TAM expansion justifies the investment.</li>
+          <li>Internal Notion Advocate program: structured playbook to expand from single-team footholds to multi-team deployments.</li>
+        </ul>
+        <span class="kpi">Target: +25% enterprise ARPA YoY through multi-team expansion</span>
+      </div>
+    </div>
+
+    <div class="pillar reveal">
+      <div class="p-meta">
+        <div class="p-index">05</div>
+        <div class="p-tag">Monetization</div>
+      </div>
+      <div class="p-body">
+        <span class="p-category">Owning the AI pricing model</span>
+        <h3>Own the AI Pricing Model</h3>
+        <p>The market is shifting from seat-based to consumption-based pricing. Workers-on-credits is directionally correct. The next move is making that model transparent enough to survive procurement scrutiny and compelling enough to drive organic upgrade without a sales conversation.</p>
+        <ul class="action-list">
+          <li>Transparent credit economics: a public calculator so customers can model monthly AI spend before committing. Opacity kills procurement.</li>
+          <li>Team-level credit dashboards with real-time breakdown by feature. Visibility builds trust.</li>
+          <li>AI ROI calculator: quantify hours saved on meeting notes, pages generated, database entries filled. Make renewals data-driven.</li>
+          <li>Freemium AI funnel: meaningful monthly credits on the free plan that build habits, then upgrade naturally — mirroring Figma's growth model.</li>
+        </ul>
+        <span class="kpi">Target: NRR 115%+ in 2026, 120%+ in 2027</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVOID -->
+<section>
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="s-num">04 — Discipline</span>
+      <h2>What not to build</h2>
+    </div>
+    <div class="two-col reveal">
+      <div></div>
+      <div class="avoid-cards">
+        <div class="avoid-card">
+          <h4>A Slack competitor</h4>
+          <p>Communication is solved. Slack and Teams are entrenched. Integrating with them is enough. A proprietary messaging layer fractures focus and can't win.</p>
+        </div>
+        <div class="avoid-card">
+          <h4>Government / FedRAMP compliance</h4>
+          <p>Match table-stakes security (SOC 2, HIPAA, GDPR). Don't pursue military compliance — incompatible with Notion's velocity and requires dedicated infrastructure.</p>
+        </div>
+        <div class="avoid-card">
+          <h4>Consumer-first roadmap</h4>
+          <p>Individual users are high-count, low-ARPU, high-churn. Consumer features matter for habit formation — they shouldn't dominate roadmap priority.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="s-num">05 — Roadmap</span>
+      <h2>18-month execution sequence</h2>
+    </div>
+    <div class="two-col reveal">
+      <div></div>
+      <div class="phases">
+        <div class="phase">
+          <span class="phase-period">H2 2026</span>
+          <h4>Ship the Foundation</h4>
+          <ul>
+            <li>Agent Certification + Audit Logs</li>
+            <li>20 native Workers connectors</li>
+            <li>5 vertical starter packs</li>
+            <li>Offline mode</li>
+            <li>AI credit transparency dashboard</li>
+          </ul>
+        </div>
+        <div class="phase">
+          <span class="phase-period">H1 2027</span>
+          <h4>Compound the Moat</h4>
+          <ul>
+            <li>Domain-tuned agent personas</li>
+            <li>Agent Templates Marketplace</li>
+            <li>Notion as MCP server</li>
+            <li>IT admin console v2</li>
+            <li>Multi-level relation traversal</li>
+          </ul>
+        </div>
+        <div class="phase">
+          <span class="phase-period">H2 2027</span>
+          <h4>Expand the Category</h4>
+          <ul>
+            <li>Visible workspace knowledge graph</li>
+            <li>HIPAA GA, FedRAMP exploration</li>
+            <li>Limited cross-app agent capabilities</li>
+            <li>Enterprise expansion playbook v2</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS -->
+<section id="metrics">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="s-num">06 — Metrics</span>
+      <h2>How we measure winning</h2>
+    </div>
+    <div class="two-col reveal">
+      <div></div>
+      <div>
+        <table>
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>2026 target</th>
+              <th>2027 target</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Enterprise accounts (500+ seats) growth</td>
+              <td class="wedge">+40% YoY</td>
+              <td class="wedge">+50% YoY</td>
+            </tr>
+            <tr>
+              <td>Active Custom Agents deployed</td>
+              <td class="wedge">2M total</td>
+              <td class="wedge">5M total</td>
+            </tr>
+            <tr>
+              <td>Active Workers deployments</td>
+              <td class="wedge">25,000</td>
+              <td class="wedge">75,000</td>
+            </tr>
+            <tr>
+              <td>Business plan monthly AI adoption</td>
+              <td class="wedge">60% of seats</td>
+              <td class="wedge">80% of seats</td>
+            </tr>
+            <tr>
+              <td>Net Revenue Retention</td>
+              <td class="wedge">115%+</td>
+              <td class="wedge">120%+</td>
+            </tr>
+            <tr>
+              <td>Multi-team enterprise expansion</td>
+              <td class="wedge">35% of accounts</td>
+              <td class="wedge">50% of accounts</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close-section">
+  <div class="close-inner reveal">
+    <span class="close-label">The core bet</span>
+    <div class="close-body">
+      <blockquote>The team that owns the <em>context layer</em> owns the agentic future.</blockquote>
+      <p>Microsoft owns the document. Salesforce owns the CRM. Jira owns the ticket. But no one owns the connective tissue — the knowledge, context, and workflow logic that sits between those systems and makes work actually happen. That is what Notion is building toward.</p>
+      <p>Workers and Agents are not features. They are the beginning of Notion becoming the programmable layer of the modern enterprise — the place where information lives, agents act on it, and decisions get made.</p>
+      <p>If Notion executes on this with the same velocity it showed in early 2026, it has a genuine shot at defining a new category before incumbents catch up. The window is open.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <p>Notion Labs, Inc. — Internal Strategic Document</p>
+    <p>May 2026 · Confidential · Draft for Discussion</p>
+  </div>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.07, rootMargin: '0px 0px -30px 0px' });
+
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = `${(i % 3) * 70}ms`;
+    obs.observe(el);
+  });
+</script>
+</body>
+</html>
